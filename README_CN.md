@@ -1,5 +1,17 @@
 # LaTeX Color Sync
 
+<p align="center">
+  <img alt="Obsidian" src="https://img.shields.io/badge/OBSIDIAN-v1.5.0%2B-9C27B0?style=for-the-badge&logo=obsidian&logoColor=white" />
+  <img alt="Version" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FLuneVoilee%2Fobsidian-latex-color-sync%2Fmain%2Fmanifest.json&query=%24.version&label=VERSION&style=for-the-badge&color=007ACC" />
+  <img alt="Downloads" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fobsidianmd%2Fobsidian-releases%2Fmaster%2Fcommunity-plugin-stats.json&query=%24%5B%22latex-color-sync%22%5D.downloads&label=DOWNLOADS&style=for-the-badge&color=7C3AED&logo=obsidian&logoColor=white" />
+  <img alt="Community Plugins" src="https://img.shields.io/badge/COMMUNITY_PLUGINS-AVAILABLE-4CAF50?style=for-the-badge&logo=obsidian&logoColor=white" />
+</p>
+<p align="center">
+  <img alt="Language" src="https://img.shields.io/badge/LANGUAGE-JAVASCRIPT-007ACC?style=for-the-badge&logo=javascript&logoColor=white" />
+  <img alt="License" src="https://img.shields.io/github/license/LuneVoilee/obsidian-latex-color-sync?style=for-the-badge&label=LICENSE&color=D4A017" />
+  <img alt="PRs Welcome" src="https://img.shields.io/badge/PRS-WELCOME-4CAF50?style=for-the-badge" />
+</p>
+
 [English README](README.md)
 
 ## 这个插件到底做什么
